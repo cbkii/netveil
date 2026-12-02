@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-10-09T03:43:24Z",
+  "generated_at": "2026-12-02T03:35:58Z",
   "sources": [
     "RIR delegated statistics",
     "RouteViews current-origin prefixes",
@@ -345,7 +345,7 @@
     ],
     "GB": [
       {
-        "ipv4": "5.80.46.175",
+        "ipv4": "2.216.218.109",
         "confidence": "high",
         "known_vpn": false,
         "known_proxy": false,
@@ -381,7 +381,7 @@
         "asn": 13285
       },
       {
-        "ipv4": "5.81.30.154",
+        "ipv4": "5.80.46.175",
         "confidence": "high",
         "known_vpn": false,
         "known_proxy": false,
@@ -417,7 +417,7 @@
         "asn": 13285
       },
       {
-        "ipv4": "5.181.136.116",
+        "ipv4": "5.81.30.154",
         "confidence": "high",
         "known_vpn": false,
         "known_proxy": false,
@@ -453,7 +453,7 @@
         "asn": 13285
       },
       {
-        "ipv4": "31.48.229.246",
+        "ipv4": "5.181.136.116",
         "confidence": "high",
         "known_vpn": false,
         "known_proxy": false,
@@ -489,7 +489,7 @@
         "asn": 13285
       },
       {
-        "ipv4": "31.90.8.200",
+        "ipv4": "31.48.229.246",
         "confidence": "high",
         "known_vpn": false,
         "known_proxy": false,
